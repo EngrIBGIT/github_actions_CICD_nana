@@ -1,0 +1,7 @@
+langchain-groq
+langchain-mcp-adapters  #Use MCP properties in lanchain
+mcp #to use all mcp packages
+
+langgraph 
+
+# fastmcp = #Fast pythonic way of building mcp
